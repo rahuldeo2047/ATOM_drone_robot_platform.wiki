@@ -1,0 +1,1 @@
+When joystick is connected and debug prints as "Start" and no event output try changing the uC selection in Arduino IDE.
